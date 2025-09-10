@@ -1,0 +1,17 @@
+body {
+    font-family: "Roboto Slab", serif;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+@media (max-width: 767px) {
+    section {
+        scroll-margin-top: 300px;
+    }
+}
+
+.navbar-collapse {
+    width: 100%;
+}
